@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Contact Loving Homes to request more information, booking, transport, or custom packages." />
+  <title>Contact | Loving Homes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading">
+    <div class="loader-wrap">
+      <div class="loader" aria-hidden="true"></div>
+      <p class="loader-title" data-i18n="ui.loadingTitle">Loading Loving Homes…</p>
+      <p class="loader-sub" data-i18n="ui.loadingSub">Preparing a safe, calm experience for your dog.</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <header class="header">
+        <a class="brand" href="index.html">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <div class="brand-title">
+            <strong data-i18n="brand.name">Loving Homes</strong>
+            <span data-i18n="brand.tagline">Dog Hotel • Hong Kong</span>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a data-nav data-i18n="nav.home" href="index.html">Home</a>
+          <a data-nav data-i18n="nav.packages" href="packages.html">Packages</a>
+          <a data-nav data-i18n="nav.contact" href="contact.html">Contact</a>
+        </nav>
+
+        <!-- ONE unified actions block -->
+        <div class="actions">
+          <div class="select-wrap">
+            <select class="select-btn" data-lang-select aria-label="Language selector">
+              <option value="en">English</option>
+              <option value="zh">中文 (Chinese)</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+
+          <button class="btn" type="button" data-theme-toggle aria-label="Toggle theme">
+            🌙 <span data-i18n="ui.theme">Theme</span>
+          </button>
+
+          <a class="btn" href="faq.html" data-i18n="nav.faq">FAQ</a>
+
+          <button id="menuBtn" class="btn icon-btn hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+        </div>
+      </header>
+
+      <div id="mobilePanel" class="mobile-panel" aria-label="Mobile menu">
+        <nav>
+          <a data-nav data-i18n="nav.home" href="index.html">Home</a>
+          <a data-nav data-i18n="nav.about" href="about.html">About</a>
+          <a data-nav data-i18n="nav.services" href="services.html">Services</a>
+          <a data-nav data-i18n="nav.packages" href="packages.html">Packages</a>
+          <a data-nav data-i18n="nav.facilities" href="facilities.html">Facilities</a>
+          <a data-nav data-i18n="nav.gallery" href="gallery.html">Gallery</a>
+          <a data-nav data-i18n="nav.faq" href="faq.html">FAQ</a>
+          <a data-nav data-i18n="nav.contact" href="contact.html">Contact</a>
+          <a data-nav data-i18n="nav.privacy" href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="kicker" data-i18n="contact.kicker">Contact</div>
+        <h1 style="margin-top:10px;" data-i18n="contact.h1">Request information or a custom plan.</h1>
+        <p class="sub" data-i18n="contact.sub">
+          Use this form to ask about availability, transport, grooming, or custom packages for long stays/special needs.
+        </p>
+
+        <div class="grid cols-2">
+          <div class="card">
+            <h2 style="margin:0 0 12px;" data-i18n="contact.form.title">Contact form</h2>
+
+            <form class="form" data-validate="true" data-i18n-aria="contact.form.aria" aria-label="Contact form">
+              <div class="alert ok" role="status" aria-live="polite"></div>
+              <div class="alert bad" role="alert" aria-live="assertive"></div>
+
+              <div class="field">
+                <label for="name" data-i18n="contact.form.nameLabel">Full name <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" data-required="true" autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label for="email" data-i18n="contact.form.emailLabel">Email <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" data-required="true" autocomplete="email" />
+              </div>
+
+              <div class="field">
+                <label for="package" data-i18n="contact.form.packageLabel">Interested package <span aria-hidden="true">*</span></label>
+                <select id="package" name="package" data-required="true">
+                  <option value="" data-i18n="contact.form.package.select">Select…</option>
+                  <option data-i18n="contact.form.package.premium">Premium</option>
+                  <option data-i18n="contact.form.package.classic">Classic</option>
+                  <option data-i18n="contact.form.package.day">Day</option>
+                  <option data-i18n="contact.form.package.custom">Custom (long stay / special needs)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message" data-i18n="contact.form.messageLabel">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  data-required="true"
+                  data-i18n-placeholder="contact.form.messagePlaceholder"
+                  placeholder="Tell us your dog’s needs: diet, meds, temperament, preferred activities, dates…"></textarea>
+              </div>
+
+              <button class="btn primary" type="submit" data-i18n="contact.form.submit">Submit</button>
+              <p class="help" data-i18n="contact.form.help">Required fields are marked by *.</p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2 style="margin:0 0 10px;" data-i18n="contact.direct.title">Direct contact</h2>
+
+
+            <ul class="list">
+              <li><strong data-i18n="contact.direct.phone">Phone:</strong> +852 0000 0000</li>
+              <li><strong data-i18n="contact.direct.email">Email:</strong> hello@lovinghomes.hk</li>
+              <li><strong data-i18n="contact.direct.location">Location:</strong> Hong Kong</li>
+              <li><strong data-i18n="contact.direct.hours">Hours:</strong> 9:00–18:00</li>
+            </ul>
+
+            <hr class="hr" />
+
+            <div class="note">
+              <strong data-i18n="contact.direct.customTitle">Custom packages:</strong>
+              <span data-i18n="contact.direct.customNote">
+                For long stays or extra requirements, contact us early so we can tailor routines and rewards properly.
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="row">
+            <div class="brand-badge" aria-hidden="true"></div>
+            <div>
+              <strong data-i18n="brand.name">Loving Homes</strong><br />
+              <span class="small" data-i18n="brand.tagline">Dog Hotel • Hong Kong</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" style="justify-content:flex-end;">
+          <a class="btn" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a class="btn" href="faq.html" data-i18n="nav.faq">FAQ</a>
+        </div>
+      </div>
+
+      <hr class="hr" />
+      <div class="small" data-i18n="footer.rights">© 2025–2026 Loving Homes. All rights reserved.</div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <div id="contextMenu" class="context-menu" aria-hidden="true">
+    <button class="context-item" data-action="back">
+      <span class="item-left">
+        <span class="icon">↩</span>
+        <span>Back</span>
+      </span>
+      <kbd>ALT + LEFT</kbd>
+    </button>
+
+    <button class="context-item disabled" disabled>
+      <span class="item-left">
+        <span class="icon">↪</span>
+        <span>Forward</span>
+      </span>
+      <kbd>SHIFT + BACKSPACE</kbd>
+    </button>
+
+    <button class="context-item" data-action="reload">
+      <span class="item-left">
+        <span class="icon">⟳</span>
+        <span>Reload</span>
+      </span>
+      <kbd>F5</kbd>
+    </button>
+
+    <div class="context-divider"></div>
+
+    <button class="context-item" data-action="fullscreen">
+      <span class="item-left">
+        <span class="icon">⛶</span>
+        <span>Enter full screen</span>
+      </span>
+      <kbd>F11</kbd>
+    </button>
+
+    <button class="context-item" data-action="copy-link">
+      <span class="item-left">
+        <span class="icon">⧉</span>
+        <span>Copy address</span>
+      </span>
+    </button>
+
+    <button class="context-item" data-action="print">
+      <span class="item-left">
+        <span class="icon">🖨</span>
+        <span>Print...</span>
+      </span>
+      <kbd>CTRL + P</kbd>
+    </button>
+
+    <div class="context-divider"></div>
+
+    <button class="context-item danger" data-action="close-menu">
+      <span class="item-left">
+        <span class="icon">✕</span>
+        <span>Close menu</span>
+      </span>
+    </button>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

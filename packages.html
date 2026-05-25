@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Loving Homes packages: Premium, Classic, Day package, plus custom long-stay/special needs packages." />
+  <title>Packages | Loving Homes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading">
+    <div class="loader-wrap">
+      <div class="loader" aria-hidden="true"></div>
+      <p class="loader-title" data-i18n="ui.loadingTitle">Loading Loving Homes…</p>
+      <p class="loader-sub" data-i18n="ui.loadingSub">Preparing a safe, calm experience for your dog.</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <header class="header">
+        <a class="brand" href="index.html">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <div class="brand-title">
+            <strong data-i18n="brand.name">Loving Homes</strong>
+            <span data-i18n="brand.tagline">Dog Hotel • Hong Kong</span>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a data-nav data-i18n="nav.home" href="index.html">Home</a>
+          <a data-nav data-i18n="nav.about" href="about.html">About</a>
+          <a data-nav data-i18n="nav.services" href="services.html">Services</a>
+          <a data-nav data-i18n="nav.packages" href="packages.html">Packages</a>
+          <a data-nav data-i18n="nav.facilities" href="facilities.html">Facilities</a>
+          <a data-nav data-i18n="nav.gallery" href="gallery.html">Gallery</a>
+          <a data-nav data-i18n="nav.faq" href="faq.html">FAQ</a>
+          <a data-nav data-i18n="nav.contact" href="contact.html">Contact</a>
+        </nav>
+
+        <!-- ONE unified actions block -->
+        <div class="actions">
+          <div class="select-wrap">
+            <select class="select-btn" data-lang-select aria-label="Language selector">
+              <option value="en">English</option>
+              <option value="zh">中文 (Chinese)</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+
+          <button class="btn" type="button" data-theme-toggle aria-label="Toggle theme">
+            🌙 <span data-i18n="ui.theme">Theme</span>
+          </button>
+
+          <a class="btn primary" href="contact.html" data-i18n="ui.requestInfo">Request Info</a>
+
+          <button id="menuBtn" class="btn icon-btn hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+        </div>
+      </header>
+
+      <div id="mobilePanel" class="mobile-panel" aria-label="Mobile menu">
+        <nav>
+          <a data-nav data-i18n="nav.home" href="index.html">Home</a>
+          <a data-nav data-i18n="nav.about" href="about.html">About</a>
+          <a data-nav data-i18n="nav.services" href="services.html">Services</a>
+          <a data-nav data-i18n="nav.packages" href="packages.html">Packages</a>
+          <a data-nav data-i18n="nav.facilities" href="facilities.html">Facilities</a>
+          <a data-nav data-i18n="nav.gallery" href="gallery.html">Gallery</a>
+          <a data-nav data-i18n="nav.faq" href="faq.html">FAQ</a>
+          <a data-nav data-i18n="nav.contact" href="contact.html">Contact</a>
+          <a data-nav data-i18n="nav.privacy" href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="kicker" data-i18n="packages.kicker">Packages</div>
+        <h1 style="margin-top:10px;" data-i18n="packages.h1">Choose the right routine for your dog.</h1>
+        <p class="sub" data-i18n="packages.sub">
+          Our packages are designed around daily activity frequency, comfort, and owner updates.
+        </p>
+
+        <div class="card">
+          <h2 style="margin:0 0 12px;" data-i18n="packages.compare.title">Package comparison</h2>
+
+          <div class="table" role="region" data-i18n-aria="packages.table.aria" aria-label="Packages comparison table" tabindex="0">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th data-i18n="packages.table.th1">Package</th>
+                  <th data-i18n="packages.table.th2">Included</th>
+                  <th data-i18n="packages.table.th3">Best for</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td><strong data-i18n="packages.premium.name">Premium</strong></td>
+                  <td>
+                    <ul class="list">
+                      <li data-i18n="packages.premium.i1">4 walks / 4 activities per day</li>
+                      <li data-i18n="packages.premium.i2">Private lawn space</li>
+                      <li data-i18n="packages.premium.i3">Daily updates / photos</li>
+                      <li data-i18n="packages.premium.i4">Rewards (as agreed with owner)</li>
+                    </ul>
+                  </td>
+                  <td data-i18n="packages.premium.best">
+                    Active dogs and owners who want daily updates & premium routine.
+                  </td>
+                </tr>
+
+                <tr>
+                  <td><strong data-i18n="packages.classic.name">Classic</strong></td>
+                  <td>
+                    <ul class="list">
+                      <li data-i18n="packages.classic.i1">3 walks / 3 activities per day</li>
+                      <li data-i18n="packages.classic.i2">Indoor play barn</li>
+                      <li data-i18n="packages.classic.i3">Relaxation area</li>
+                      <li data-i18n="packages.classic.i4">Grooming & cleaning session</li>
+                    </ul>
+                  </td>
+                  <td data-i18n="packages.classic.best">
+                    Balanced routine with comfort + grooming included.
+                  </td>
+                </tr>
+
+                <tr>
+                  <td><strong data-i18n="packages.day.name">Day</strong></td>
+                  <td>
+                    <ul class="list">
+                      <li data-i18n="packages.day.i1">2 walks per day</li>
+                      <li data-i18n="packages.day.i2">Outdoor play area</li>
+                      <li data-i18n="packages.day.i3">Agility track</li>
+                      <li data-i18n="packages.day.i4">Digging pit (sand)</li>
+                    </ul>
+                  </td>
+                  <td data-i18n="packages.day.best">
+                    Day stays and lighter routine with structured play.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" style="margin-top:14px;" data-i18n-html="packages.note">
+            <strong>Custom packages:</strong> Available for long stays or dogs with additional requirements.
+            Please contact us to arrange a tailored plan.
+          </div>
+
+          <div class="row" style="margin-top:14px;">
+            <a class="btn primary" href="contact.html" data-i18n="packages.cta.booking">Request a Booking / Custom Plan</a>
+            <a class="btn" href="faq.html" data-i18n="packages.cta.faq">Read FAQ</a>
+          </div>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="grid cols-3">
+          <div class="card">
+            <h3 data-i18n="packages.hl.premium.title">Premium (highlight)</h3>
+            <p data-i18n="packages.hl.premium.desc">
+              Most requested for owners who want “visibility”: daily photo updates + agreed rewards,
+              plus private lawn and high activity frequency.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="packages.hl.classic.title">Classic (balanced)</h3>
+            <p data-i18n="packages.hl.classic.desc">
+              A stable routine that suits many dogs: play barn + relaxation zone + grooming/cleaning session.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="packages.hl.day.title">Day (structured play)</h3>
+            <p data-i18n="packages.hl.day.desc">
+              Ideal for daytime boarding: agility, safe outdoor play, and walk routine.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="row">
+            <div class="brand-badge" aria-hidden="true"></div>
+            <div>
+              <strong data-i18n="brand.name">Loving Homes</strong><br />
+              <span class="small" data-i18n="brand.tagline">Dog Hotel • Hong Kong</span>
+            </div>
+          </div>
+          <p class="small" style="margin-top:10px;" data-i18n="packages.footerPitch">Packages built around routine.</p>
+        </div>
+
+        <div class="row" style="justify-content:flex-end;">
+          <a class="btn" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a class="btn" href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a class="btn primary" href="contact.html" data-i18n="ui.requestInfo">Request Info</a>
+        </div>
+      </div>
+
+      <hr class="hr" />
+      <div class="small" data-i18n="footer.rights">© 2025–2026 Loving Homes. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="contextMenu" class="context-menu" aria-hidden="true">
+    <button class="context-item" data-action="back">
+      <span class="item-left">
+        <span class="icon">↩</span>
+        <span>Back</span>
+      </span>
+      <kbd>ALT + LEFT</kbd>
+    </button>
+
+    <button class="context-item disabled" disabled>
+      <span class="item-left">
+        <span class="icon">↪</span>
+        <span>Forward</span>
+      </span>
+      <kbd>SHIFT + BACKSPACE</kbd>
+    </button>
+
+    <button class="context-item" data-action="reload">
+      <span class="item-left">
+        <span class="icon">⟳</span>
+        <span>Reload</span>
+      </span>
+      <kbd>F5</kbd>
+    </button>
+
+    <div class="context-divider"></div>
+
+    <button class="context-item" data-action="fullscreen">
+      <span class="item-left">
+        <span class="icon">⛶</span>
+        <span>Enter full screen</span>
+      </span>
+      <kbd>F11</kbd>
+    </button>
+
+    <button class="context-item" data-action="copy-link">
+      <span class="item-left">
+        <span class="icon">⧉</span>
+        <span>Copy address</span>
+      </span>
+    </button>
+
+    <button class="context-item" data-action="print">
+      <span class="item-left">
+        <span class="icon">🖨</span>
+        <span>Print...</span>
+      </span>
+      <kbd>CTRL + P</kbd>
+    </button>
+
+    <div class="context-divider"></div>
+
+    <button class="context-item danger" data-action="close-menu">
+      <span class="item-left">
+        <span class="icon">✕</span>
+        <span>Close menu</span>
+      </span>
+    </button>
+  </div>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
